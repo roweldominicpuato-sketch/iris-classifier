@@ -1,0 +1,6 @@
+import joblib
+import os
+
+os.makedirs('outputs', exist_ok=True)
+
+joblib.dump(model, 'outputs/model.joblib) 
